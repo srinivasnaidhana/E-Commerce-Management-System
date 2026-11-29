@@ -1,0 +1,362 @@
+[
+    {
+        "name": "BOLTT ACE 5G (Arctic White, 64 GB)",
+        "price": "₹11,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "BOLTT EVO (Midnight Black, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Ai+ Pulse 2 (Purple, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "vivo T5 Lite 44W 5G (Twilight Shadow, 64 GB)",
+        "price": "₹17,499",
+        "rating": "4.3"
+    },
+    {
+        "name": "Mivi One 5G (Burgundy, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Mivi One 5G (Green, 128 GB)",
+        "price": "₹14,999",
+        "rating": "4"
+    },
+    {
+        "name": "MOTOROLA g37 power (PANTONE Nautical Blue, 64 GB)",
+        "price": "₹14,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "HMD VIBE2 5G (Nordic Blue, 128 GB)",
+        "price": "₹14,999",
+        "rating": "4.5"
+    },
+    {
+        "name": "Samsung Galaxy M07 (Black, 64 GB)",
+        "price": "₹11,799",
+        "rating": "4.2"
+    },
+    {
+        "name": "vivo T5x 5G (Cosmic Green, 128 GB)",
+        "price": "₹27,249",
+        "rating": "4.4"
+    },
+    {
+        "name": "Nothing Phone (4b) (Blue, 128 GB)",
+        "price": "₹29,999",
+        "rating": "4.4"
+    },
+    {
+        "name": "Mivi One 5G (Burgundy, 128 GB)",
+        "price": "₹16,499",
+        "rating": "4"
+    },
+    {
+        "name": "vivo T5 Lite 44W 5G (Twilight Shadow, 128 GB)",
+        "price": "₹22,499",
+        "rating": "4.3"
+    },
+    {
+        "name": "Vivo T4 Lite 5G (Prism Blue 2026) ( 4GB 64GB)",
+        "price": "₹16,999",
+        "rating": "4.3"
+    },
+    {
+        "name": "Ai+ Pulse 2 (Blue, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Apple iPhone 17 (White, 256 GB)",
+        "price": "₹89,999",
+        "rating": "4.6"
+    },
+    {
+        "name": "Mivi One 5G (Green, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Mivi One 5G (Dark Blue, 128 GB)",
+        "price": "₹16,499",
+        "rating": "4"
+    },
+    {
+        "name": "Ai+ Pulse 2 (Green, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Ai+ Nova 2 Neo 5G (Black, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.3"
+    },
+    {
+        "name": "Mivi One 5G (Green, 128 GB)",
+        "price": "₹16,499",
+        "rating": "4"
+    },
+    {
+        "name": "Mivi One 5G (Dark Blue, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Ai+ Nova 2 Neo 5G (Green, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.3"
+    },
+    {
+        "name": "Ai+ Pulse 2 (Pink, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Samsung Galaxy A36 5G (Dark Blue, 128 GB)",
+        "price": "₹24,999",
+        "rating": "4.4"
+    },
+    {
+        "name": "Vivo T4 Lite 5G (Titanium Gold 2026) (4GB 128GB)",
+        "price": "₹18,499",
+        "rating": "4.3"
+    },
+    {
+        "name": "Mivi One 5G (Burgundy, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "BOLTT EVO (Midnight Black, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Ai+ Nova 2 5G (Blue, 64 GB)",
+        "price": "₹11,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "Ai+ Nova 2 Neo 5G (Blue, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.3"
+    },
+    {
+        "name": "Mivi One 5G (Green, 128 GB)",
+        "price": "₹14,999",
+        "rating": "4"
+    },
+    {
+        "name": "Mivi One 5G (Burgundy, 128 GB)",
+        "price": "₹16,499",
+        "rating": "4"
+    },
+    {
+        "name": "Ai+ Nova 2 5G (Purple, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "MOTOROLA g37 power (PANTONE Nautical Blue, 128 GB)",
+        "price": "₹16,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "vivo T5 Lite 44W 5G (Wave Blue, 256 GB)",
+        "price": "₹26,499",
+        "rating": "4.3"
+    },
+    {
+        "name": "HMD Vibe2 5G (Nordic Blue, 128 GB)",
+        "price": "₹13,999",
+        "rating": "4.4"
+    },
+    {
+        "name": "Nothing Phone (4b) (Black, 128 GB)",
+        "price": "₹29,999",
+        "rating": "4.4"
+    },
+    {
+        "name": "Mivi One 5G (Green, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Ai+ Nova 2 5G (Purple, 64 GB)",
+        "price": "₹11,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "Ai+ Pulse 2 FE (Black, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "Mivi One 5G (Green, 128 GB)",
+        "price": "₹16,499",
+        "rating": "4"
+    },
+    {
+        "name": "Mivi One 5G (Dark Blue, 128 GB)",
+        "price": "₹16,499",
+        "rating": "4"
+    },
+    {
+        "name": "Samsung Galaxy F07 (Green, 64 GB)",
+        "price": "₹11,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "OnePlus N6 5G (Midnight Green, 128 GB)",
+        "price": "₹22,640",
+        "rating": "4.2"
+    },
+    {
+        "name": "Ai+ Nova 2 Power 5G (Blue Fusion, 128 GB)",
+        "price": "₹17,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "REDMI A7 Pro 5G (Mist Blue, 64 GB)",
+        "price": "₹14,437",
+        "rating": "3.9"
+    },
+    {
+        "name": "Mivi One 5G (Dark Blue, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "BOLTT ACE 5G (Midnight Black, 64 GB)",
+        "price": "₹11,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "vivo T5 Lite 44W 5G (Twilight Shadow, 128 GB)",
+        "price": "₹19,999",
+        "rating": "4.3"
+    },
+    {
+        "name": "Ai+ Nova 2 Power 5G (Deep Purple, 128 GB)",
+        "price": "₹16,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "Mivi One 5G (Burgundy, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "BOLTT EVO (Midnight Black, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "MOTOROLA g37 (PANTONE Nautical Blue, 64 GB)",
+        "price": "₹14,499",
+        "rating": "4.2"
+    },
+    {
+        "name": "MOTOROLA g37 power (PANTONE Impenetrable, 64 GB)",
+        "price": "₹14,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "Ai+ Pulse 2 FE (Blue, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "MOTOROLA g max (PANTONE Stargazer, 128 GB)",
+        "price": "₹21,499",
+        "rating": "4"
+    },
+    {
+        "name": "Mivi One 5G (Green, 128 GB)",
+        "price": "₹14,999",
+        "rating": "4"
+    },
+    {
+        "name": "Mivi One 5G (Burgundy, 128 GB)",
+        "price": "₹16,499",
+        "rating": "4"
+    },
+    {
+        "name": "Samsung Galaxy A36 5G (Awesome Lavender, 128 GB)",
+        "price": "₹24,999",
+        "rating": "4.4"
+    },
+    {
+        "name": "Ai+ Nova 2 Power 5G (Deep Purple, 128 GB)",
+        "price": "₹17,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "Nothing Phone (4b) (Black, 128 GB)",
+        "price": "₹29,999",
+        "rating": "4.4"
+    },
+    {
+        "name": "Mivi One 5G (Green, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "MOTOROLA Edge 70 Fusion Snapdragon (Pantone SILHOUETTE, 128 GB)",
+        "price": "₹30,999",
+        "rating": "4.4"
+    },
+    {
+        "name": "realme Narzo 80 Lite (See Blue, 64 GB)",
+        "price": "₹13,328",
+        "rating": "4.2"
+    },
+    {
+        "name": "POCO C85x 5G (Elite Black, 64 GB)",
+        "price": "₹13,999",
+        "rating": "4"
+    },
+    {
+        "name": "Ai+ Pulse 2 FE (Green, 64 GB)",
+        "price": "₹8,999",
+        "rating": "4.2"
+    },
+    {
+        "name": "Mivi One 5G (Green, 128 GB)",
+        "price": "₹16,499",
+        "rating": "4"
+    },
+    {
+        "name": "Mivi One 5G (Dark Blue, 128 GB)",
+        "price": "₹16,499",
+        "rating": "4"
+    },
+    {
+        "name": "OnePlus N6 5G (Fresh Mint, 128 GB)",
+        "price": "₹22,500",
+        "rating": "4.2"
+    },
+    {
+        "name": "realme Narzo 100x 5g (Midnight Black, 128 GB)",
+        "price": "₹19,520",
+        "rating": "4.2"
+    },
+    {
+        "name": "Mivi One 5G (Dark Blue, 128 GB)",
+        "price": "₹12,999",
+        "rating": "4.1"
+    },
+    {
+        "name": "BOLTT ACE 5G (Midnight Black, 64 GB)",
+        "price": "₹11,999",
+        "rating": "4.1"
+    }
+]

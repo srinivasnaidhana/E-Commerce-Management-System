@@ -1,0 +1,5 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+print("NumPy working!")
+print("Matplotlib working!")

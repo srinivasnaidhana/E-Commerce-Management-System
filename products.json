@@ -1,0 +1,9 @@
+[
+    {
+        "product_code": "P101",
+        "product_name": "Laptop",
+        "brand": "Dell",
+        "price": 55000.0,
+        "warranty_years": 2
+    }
+]
